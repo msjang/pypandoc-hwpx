@@ -19,6 +19,8 @@
 
 ## 설치
 
+별도 설치 없이 브라우저에서 `.docx`, `.md`, `.html` 파일을 바로 `.hwpx`로 변환해 보려면 [브라우저에서 HWPX 변환 실행하기](https://socialistic.ai/ko/skill/pypandoc-hwpx-0a1d82?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)를 이용할 수 있습니다. 로컬 CLI 환경이 필요한 경우 아래 방법으로 설치합니다.
+
 ### PyPI 설치 (권장)
 
 ```bash
